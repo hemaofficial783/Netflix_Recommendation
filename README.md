@@ -1,0 +1,1 @@
+AI-powered Netflix Movie Recommendation System built using Machine Learning and Streamlit. This project recommends similar movies based on user selection using content-based filtering and cosine similarity. It features a modern Netflix-style UI with movie posters and fast recommendations. Technologies used include Python, Pandas, NumPy, Pickle, and Streamlit.
